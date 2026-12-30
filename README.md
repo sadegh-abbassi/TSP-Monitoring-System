@@ -103,3 +103,25 @@ No proprietary source code, confidential configuration, or sensitive operational
 Project: TSP Monitoring System
 Version: 2.2.100
 Domain: Air Traffic Management | Linux Systems | Distributed Monitoring | System Integration
+## Documentation
+
+Detailed technical documentation is available in the following files:
+
+| Document | Description |
+|---|---|
+| [Technical Overview](docs/PROJECT_TECHNICAL_OVERVIEW.md) | Project overview, monitoring capabilities, health assessment, and legacy compatibility |
+| [System Architecture](docs/architecture.md) | High-level architecture and monitoring data flow |
+| [Test Summary](docs/test-summary.md) | Testing scope and operational validation |
+| [Engineering Contributions](docs/engineering-contributions.md) | Engineering responsibilities and technical skills |
+
+## Project Status
+
+**Release:** v2.2.100
+
+**Project Type:** Independent ATM Monitoring Platform
+
+**Target Environment:** Legacy 32-bit Linux / RHEL3-compatible systems
+
+**Documentation:** Available
+
+**Source Code:** Not publicly included in this repository.
