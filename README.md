@@ -1,5 +1,5 @@
 ## TSP Monitoring System v2.2.100
-
+![TSP Monitoring System Dashboard](dashboard-overview.png)
 #### Independent Monitoring Platform for Legacy Air Traffic Management Systems
 
 ### Overview
