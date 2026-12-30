@@ -66,7 +66,7 @@ Resource-conscious GUI updates and monitoring operations.
 
 ### Legacy Platform Compatibility
 
-##### The application was developed for an existing 32-bit Linux environment based on:
+#### The application was developed for an existing 32-bit Linux environment based on:
 
 RHEL3-compatible Linux platform.
 
