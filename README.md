@@ -34,7 +34,7 @@ Network and Services: Monitoring of network interfaces, connectivity, and essent
 
 Strip Printers: Monitoring of printer availability and operational status.
 
-Additional monitoring functions include:
+#### Additional monitoring functions include:
 
 Radar data reception and quality-related monitoring.
 
@@ -86,7 +86,7 @@ Version 2.2.100 includes the operational monitoring functions described above.
 
 Some advanced diagnostic and analytical modules, including AFTN Analysis, Environment Analysis, Log Analyzer, Record Analysis, and Prediction, are not operational features of this release.
 
-Development and Engineering Contribution
+### Development and Engineering Contribution
 
 The project involved system analysis, architecture design, integration, troubleshooting, testing, and operational validation.
 
