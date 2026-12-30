@@ -22,7 +22,7 @@ Central Monitoring Engine: Collects and consolidates monitoring results and mana
 
 Distributed Node Agents: Perform monitoring tasks on designated nodes and report their status to the central engine.
 
-Monitoring Capabilities
+### Monitoring Capabilities
 
 The implemented monitoring functions cover four main areas:
 
@@ -64,9 +64,9 @@ Monitoring snapshot freshness validation.
 
 Resource-conscious GUI updates and monitoring operations.
 
-Legacy Platform Compatibility
+### Legacy Platform Compatibility
 
-The application was developed for an existing 32-bit Linux environment based on:
+#### The application was developed for an existing 32-bit Linux environment based on:
 
 RHEL3-compatible Linux platform.
 
@@ -80,7 +80,7 @@ Compatibility with existing legacy hardware was a core design requirement.
 
 CPU utilization was evaluated, and optimization work was performed to reduce monitoring overhead on the older hardware.
 
-Implementation Status
+### Implementation Status
 
 Version 2.2.100 includes the operational monitoring functions described above.
 
@@ -92,7 +92,7 @@ The project involved system analysis, architecture design, integration, troubles
 
 AI-assisted development tools supported parts of the implementation. System design decisions, integration direction, testing, and validation were guided by the project developer.
 
-Project Scope and Disclaimer
+### Project Scope and Disclaimer
 
 TSP Monitoring System is an independent engineering project. It is not an official Thales product and is not endorsed by Thales.
 
